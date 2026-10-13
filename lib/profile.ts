@@ -1,7 +1,8 @@
 export const profile = {
   name: "Mainak Chandra",
-  title: "Engineering Professional | Test Automation | Production Reliability",
-  summary: "Engineering professional with 7 years of experience across test automation, production reliability, cloud/Linux systems, and release validation. Hands-on with Java, Python, Selenium WebDriver, TestNG, SQL, APIs, and debugging. At PwC, validated 350,000+ learner accounts and built AI automation that reduced manual reporting effort by up to 95%. Built production-grade automation and software projects spanning semantic search, API integrations, CI/CD, and web engineering.",
+  title: "QA Automation Engineer | Java, Selenium, TestNG & SQL",
+  summary: "I build maintainable test automation with Java, Selenium and TestNG, backed by 7 years across IT operations, application support and release validation. My work combines automated user journeys, SQL troubleshooting and production reliability. Seeking SDET and QA Automation opportunities.",
+  about: "At TCS, I worked with AWS and Linux systems; at PwC, I support global learning platforms through release assurance, migration validation and structured incident resolution. I bring that operational perspective to automation: understanding failure modes, validating data and making problems easier to diagnose. My projects extend this experience into Java test frameworks, Python semantic search and API integrations.",
   email: "subham.cm6@gmail.com",
   location: "Kolkata, India",
   links: {
@@ -45,7 +46,7 @@ export const profile = {
       title:"QTrip QA",
       date:"Jul 2026",
       category:"Professional Project",
-      featured:true,
+      featured:false,
       description:"Automated the QTrip travel application using a maintainable Selenium and TestNG framework. Designed and automated key user flows with Page Object Model and Page Factory, used Apache POI for data-driven testing, grouped TestNG test cases, implemented reusable wrapper methods, and generated customised Extent Reports.",
       scope:["Automated key QTrip user journeys end to end.","Implemented Page Object Model and Page Factory components.","Used Apache POI for data-driven testing.","Added reusable wrapper methods, TestNG grouping and customised Extent Reports."],
       skills:["Java","Selenium WebDriver","TestNG","Page Object Model","Page Factory","XPath","Apache POI","Data-Driven Testing","Extent Reports","Wrapper Methods"]
@@ -54,7 +55,7 @@ export const profile = {
       title:"YouTube Automation",
       date:"May - Jun 2026",
       category:"Professional Project",
-      featured:true,
+      featured:false,
       description:"Automated YouTube browsing and video-validation workflows and asserted visible properties such as views, likes and related video information using stable Selenium locators and TestNG validations.",
       scope:["Automated YouTube browsing workflows.","Validated video metadata, views, likes and related video information.","Used stable locators, waits and TestNG assertions."],
       skills:["Java","Selenium WebDriver","TestNG","XPath","Assertions","Dynamic Element Handling"]
@@ -63,7 +64,7 @@ export const profile = {
       title:"LeetCode Automation",
       date:"May - Jun 2026",
       category:"Professional Project",
-      featured:true,
+      featured:false,
       description:"Automated the LeetCode problems page to validate the latest problem entries and verify that solution submission is blocked for users who are not signed in.",
       scope:["Validated the latest problem entries on the LeetCode problems page.","Verified unauthenticated users cannot submit solutions.","Implemented dynamic XPath, explicit waits and assertions."],
       skills:["Java","Selenium WebDriver","Dynamic XPath","Explicit Waits","Assertions","TestNG"]
@@ -72,7 +73,7 @@ export const profile = {
       title:"Flipkart Automation",
       date:"Jul 2025 - Present",
       category:"Professional Project",
-      featured:true,
+      featured:false,
       description:"Developed an end-to-end automation framework for Flipkart covering product search, filtering, sorting and validation of titles, ratings, reviews, discounts and image URLs using robust XPath locators and explicit waits.",
       scope:["Automated product search, filtering and sorting.","Extracted and validated ratings, reviews, discounts, titles and image URLs.","Used explicit waits, assertions, wrapper methods and dynamic element handling."],
       skills:["Java","Selenium WebDriver","TestNG","XPath","Page Object Model","WebDriverManager","Gradle","Assertions","Explicit Waits","Wrapper Methods"]
@@ -105,7 +106,7 @@ export const profile = {
       title:"Amazon Store Automation",
       date:"Dec 2025",
       category:"Professional Project",
-      featured:true,
+      featured:false,
       description:"Automated the Amazon store search feature and validated the resulting data. Navigation-menu features and footer elements were also verified.",
       scope:["Verified the homepage URL.","Verified search functionality.","Verified the navigation menu."],
       skills:["Selenium WebDriver","Java","XPath","TestNG"]
@@ -122,7 +123,7 @@ export const profile = {
       title:"QCalc",
       date:"Oct 2025",
       category:"Mini Project",
-      featured:true,
+      featured:false,
       description:"Built a simple calculator in Java using Gradle, implemented arithmetic operations, fixed compilation and logical issues, and verified the application with unit tests.",
       scope:["Generated a Java Gradle project using the command line.","Implemented basic arithmetic operations.","Ran unit tests to verify functionality.","Fixed syntax, import and compilation errors.","Resolved logical issues and corrected method definitions based on required data types.","Executed unit tests after debugging."],
       skills:["Java","Gradle","Unit Testing","Debugging"]
@@ -151,7 +152,7 @@ export const profile = {
       featured:true,
       demoUrl:"https://mainak-portfolio-chi.vercel.app/",
       githubUrl:"https://github.com/cm6-zombie/My-3D-Website",
-      description:"Built and deployed a production-grade interactive portfolio using Next.js 14, TypeScript, React, React Three Fiber/Three.js, Framer Motion, and Vercel, with live developer-data integrations and graceful fallbacks.",
+      description:"Built and deployed a interactive portfolio using Next.js 14, TypeScript, React, React Three Fiber/Three.js, Framer Motion, and Vercel, with live developer-data integrations and graceful fallbacks.",
       scope:[
         "Built a responsive interactive 3D experience with React Three Fiber/Three.js and Framer Motion.",
         "Implemented SEO metadata, analytics, and automated Vercel redeployment.",
@@ -162,6 +163,7 @@ export const profile = {
     },
     {
       title:"QKart QA Automation",
+      githubUrl:"https://github.com/cm6-zombie/Qkart_QA",
       date:"2025 - Present",
       category:"QA Automation Project",
       featured:true,
