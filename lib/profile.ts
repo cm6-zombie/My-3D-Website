@@ -9,7 +9,7 @@ export const profile = {
     github: "https://github.com/cm6-zombie",
     leetcode: "https://leetcode.com/u/mainak000/",
     crio: "https://www.crio.do/learn/portfolio/subham-cm6/",
-    resume: "/Mainak-Chandra-Resume.pdf"
+    resume: "https://drive.google.com/uc?export=download&id=1zB9tcDKMaZtiZyFOy_JgJ3OXP47FD4-W"
   },
   technicalSkills: ["Java","Python","TypeScript","SQL / T-SQL","Selenium WebDriver","TestNG","pytest","Page Object Model (POM)","Apache POI","Data-Driven Testing","XPath","Assertions","Explicit Waits","Test Listeners","REST APIs","Next.js API Routes","JSON","API Integration","Data Validation","Error Handling","Data Normalization","Caching","Fallback Strategies","Sentence Transformers","Text Embeddings","Semantic Search","Cosine Similarity","Ranking & Scoring Algorithms","Resume Parsing","MySQL","Microsoft SQL Server","AWS EC2","IAM","CloudWatch","S3","VPC","Linux","Debugging","Root Cause Analysis (RCA)","Production Monitoring","Release Validation","Next.js","React","Microsoft Copilot Studio","Git","GitHub Actions","Gradle","OOP","Agile / Scrum","STLC"],
   softSkills: ["Cross-functional collaboration","Stakeholder coordination","Structured problem solving","Technical documentation","Risk assessment","Audit-ready execution"],
