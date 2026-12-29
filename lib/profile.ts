@@ -1,8 +1,8 @@
 export const profile = {
   name: "Mainak Chandra",
   title: "QA Automation Engineer | Java, Selenium, TestNG & SQL",
-  summary: "I build maintainable test automation with Java, Selenium and TestNG, backed by 7 years across IT operations, application support and release validation. My work combines automated user journeys, SQL troubleshooting and production reliability. Seeking SDET and QA Automation opportunities.",
-  about: "At TCS, I worked with AWS and Linux systems; at PwC, I support global learning platforms through release assurance, migration validation and structured incident resolution. I bring that operational perspective to automation: understanding failure modes, validating data and making problems easier to diagnose. My projects extend this experience into Java test frameworks, Python semantic search and API integrations.",
+  summary: "QA Automation Engineer with 7 years of experience across enterprise application support, release validation, production reliability, and test automation. Hands-on with Java, Selenium WebDriver, TestNG, Page Object Model (POM), XPath, explicit waits, and data-driven testing using Apache POI. Experienced in automation framework ownership, CI/CD-integrated test suites, REST API validation with Postman and Swagger, and functional, smoke, regression, and acceptance testing. I also bring a strong foundation in AWS, Linux, production monitoring, SQL troubleshooting, and root cause analysis.",
+  about: "I am a QA Automation Engineer with a 7-year IT background spanning enterprise application support, AWS/Linux operations, release validation, and software testing. At PwC, my work focuses on building and maintaining Java-based UI automation, validating APIs and enterprise workflows, integrating tests into CI/CD release processes, and investigating defects through SQL, logs, and root cause analysis. At TCS, I built my foundation in Linux administration and AWS infrastructure operations. I combine a quality-engineering mindset with production experience to build reliable, maintainable tests and improve release confidence.",
   email: "subham.cm6@gmail.com",
   location: "Kolkata, India",
   links: {
@@ -20,22 +20,24 @@ export const profile = {
   experience: [
     {
       company:"PricewaterhouseCoopers (PwC) Services LLP",
-      role:"Senior Associate",
+      role:"Senior Associate | QA Automation",
       period:"July 2021 - Present",
       points:[
-        "Led pre-launch validation, risk assessment, and go-live assurance for global LMS implementations and integrations spanning HRMS, Active Directory, and third-party content providers; coordinated engineering, integration, and business stakeholders across release cycles.",
-        "Validated and reconciled 350,000+ learner accounts during a large-scale LMS migration, applying completion-precedence rules and migrating exclusive training records to preserve learning-history continuity.",
-        "Investigated complex multi-platform production issues through structured RCA and SQL-based troubleshooting; drove cross-functional resolution and recurrence-reduction actions while maintaining SLA and audit requirements.",
-        "Built AI agents in Microsoft Copilot Studio to automate ServiceNow ticket trend analysis, reducing manual reporting effort by up to 95% and producing KPI and trend outputs for monthly and quarterly reviews.",
-        "Standardized support workflows, SOPs, runbooks, and operational procedures to improve repeatability across incident, change, problem, release, and go-live activities."
+        "Designed, developed, and maintained automated functional and regression tests for the Global Catalogue Request Management system, validating submissions across request categories and high-, medium-, and low-priority workflows, with smoke checks after releases.",
+        "Owned and enhanced test automation frameworks for the launch of a new internal Learning Management System (LMS), covering functional, integration, end-to-end, smoke, regression, and acceptance scenarios to validate business workflows and release readiness.",
+        "Integrated automated test suites into CI/CD release workflows to provide rapid quality feedback; collaborated with developers, product/business stakeholders, and integration teams on requirements, test coverage, risks, and go-live decisions.",
+        "Tested REST APIs using Postman and Swagger during the LMS launch; validated service responses and integration data with SQL queries, and reconciled 350,000+ learner accounts during migration to preserve learning-history continuity.",
+        "Investigated failed automated tests, API defects, and integration issues using SQL, logs, and root cause analysis; partnered with engineering teams to triage defects, verify fixes, and improve test framework reliability.",
+        "Built Copilot Studio agents for ServiceNow incident trend analysis, reducing manual reporting effort by up to 95% and improving KPI reporting and recurring issue visibility.",
+        "Maintained test cases, automation scripts, test evidence, SOPs, and release runbooks; refined reusable test utilities to improve maintainability, coverage, traceability, and audit readiness."
       ]
     },
     {
       company:"Tata Consultancy Services (TCS)",
-      role:"Systems Engineer",
+      role:"Systems Engineer | AWS & Linux",
       period:"June 2019 - July 2021",
       points:[
-        "Managed Linux systems on AWS EC2 across RHEL, CentOS, and Ubuntu; monitored CPU, memory, disk, CloudWatch metrics, and Linux system logs to diagnose reliability and performance issues.",
+        "Managed Linux systems on AWS EC2 across RHEL, CentOS, and Ubuntu; monitored CPU, memory, disk, CloudWatch metrics, and Linux logs to diagnose reliability and performance issues.",
         "Automated patch management and infrastructure provisioning using AWS Systems Manager Patch Manager, Ansible, Terraform, and CloudFormation.",
         "Configured IAM, security groups, firewalls, VPC/networking, storage, and backup/disaster-recovery controls using AWS Backup, EBS snapshots, and Route 53 failover."
       ]
